@@ -34,6 +34,17 @@ function App() {
 				<Route path="/patrz"       element={<Mirror path="watch"      />} />
 				<Route path="/granit"      element={<Mirror path="undergo"    />} />
 
+				{/* Dziennik 29 Zapomnienie – zagadki multimedialne (wersja z PDF) */}
+				<Route path="/cloud"       element={<Mirror path="cloud"      />} />
+				<Route path="/stones"      element={<Mirror path="stones"     />} />
+				<Route path="/silence"     element={<Mirror path="silence"    />} />
+				<Route path="/cave"        element={<Mirror path="cave"       />} />
+				<Route path="/lightson"    element={<Mirror path="lightson"   />} />
+				<Route path="/lightsoff"   element={<Mirror path="lightsoff"  />} />
+				<Route path="/apparatus"   element={<Mirror path="apparatus"  />} />
+				<Route path="/watch"       element={<Mirror path="watch"      />} />
+				<Route path="/undergo"     element={<Mirror path="undergo"    />} />
+
 				<Route path="*" element={<NotFound />} />
 			</Routes>
 		</HashRouter>
