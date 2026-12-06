@@ -2,11 +2,9 @@
 	{
 		"id": "0",
 		"answer": "92",
-		"key": "Brawo!",
+		"key": "brawo",
 		"answerDescription": "Dodanie dwóch liczb da rozwiązanie.",
-		"tips": [
-			"To powinno być proste, matematyczne zadanie."
-		]
+		"tips": []
 	},
 	{
 		"id": "1",
@@ -14,7 +12,8 @@
 		"key": "torbiel",
 		"answerDescription": "Ślad w książce wygląda, jakby postawiono na niej kubek z kawą.",
 		"tips": [
-			"Co mogło stać w tym miejscu?"
+			"Ten ślad mi coś przypomina…",
+			"Nie herbata"
 		]
 	},
 	{
@@ -23,25 +22,28 @@
 		"key": "szyny",
 		"answerDescription": "Po obróceniu książki do góry nogami cyfry można odczytać jako litery.",
 		"tips": [
-			"Spójrz na to z innej strony."
+			"Obróć książkę do góry nogami",
+			"Na jakie litery składają się cyfry?"
 		]
 	},
 	{
 		"id": "3",
-		"answer": "anerfehC adimariP",
+		"answer": ["adimarip", "anerfehC adimarip"],
 		"key": "czerwień",
 		"answerDescription": "Podane liczby to współrzędne GPS wskazujące położenie piramidy Chefrena.",
 		"tips": [
-			"To gdzieś w Afryce..."
+			"Znajdź współrzędne",
+			"Chefrena, Cheopsa, Mykerinosa etc."
 		]
 	},
 	{
 		"id": "4",
-		"answer": "żór",
+		"answer": ["ywożór", "żór"],
 		"key": "wataha",
 		"answerDescription": "Po odjęciu od słowa torbiel cząstki tor- (której synonim to: szyny) uzyskuje się słowo biel. Biel dodana do czerwieni daje róż.",
 		"tips": [
-			"Myśl synonimami, a potem barwami."
+			"Rozwiąż rebus",
+			"1 tor to część szyn"
 		]
 	},
 	{
@@ -50,16 +52,18 @@
 		"key": "żelazo",
 		"answerDescription": "Czytając litery spiralnie (od zewnątrz do środka), można odczytać kolejne liczby.",
 		"tips": [
-			"Podążaj ścieżką liczb."
+			"Poruszaj się po spirali do środka",
+			"Podaj ciąg liczbowy"
 		]
 	},
 	{
 		"id": "6",
-		"answer": "2653589",
+		"answer": "9862",
 		"key": "cynk",
 		"answerDescription": "Wypisane cyfry to kolejne cyfry liczby pi. Niektóre z nich są błędne – odpowiedzią są zaś poprawne wartości.",
 		"tips": [
-			"To bardzo specjalna liczba."
+			"Liczba π",
+			"Co jest nie tak z tą liczbą?"
 		]
 	},
 	{
@@ -68,7 +72,8 @@
 		"key": "iluzja",
 		"answerDescription": "W układzie okresowym każdy pierwiastek chemiczny ma swój numer. Wymnażając te przypisane numery, uzyskuje się odpowiedź.",
 		"tips": [
-			"Poproś Mendelejewa o pomoc."
+			"Sprawdź liczby atomowe",
+			"Wykonaj równanie"
 		]
 	},
 	{
@@ -77,25 +82,28 @@
 		"key": "nie",
 		"answerDescription": "Podążając jedyną możliwą trasą do środka labiryntu, odczytuje się kolejne litery hasła.",
 		"tips": [
-			"Tylko jedna trasa prowadzi do środka."
+			"Przejdź labirynt",
+			"Zaczynasz w O, kończysz na N"
 		]
 	},
 	{
 		"id": "9",
-		"answer": "OCFTI93",
+		"answer": ["ocfti93", "OCFTI93"],
 		"key": "pyta",
 		"answerDescription": "Oba opisy utworzone są według wzoru: telefoniczny numer kierunkowy, dwuliterowa nazwa krajowej domeny internetowej, kod IATA lotniska w mieście. Koloseum wskazuje, że chodzi o włoskie miasto Rzym.",
 		"tips": [
-			"Telefon, internet, lotnisko."
+			"Sprawdź znaczenie skrótu FRCDG",
+			"Ile km od wieży znajduje się to lotnisko?"
 		]
 	},
 	{
 		"id": "10",
-		"answer": "eraepsekahS",
+		"answer": ["ripskezS mailliW", "ripskezS", "eraepsekahS", "eraepsekahS mailliW"],
 		"key": "strach",
 		"answerDescription": "„Oto jest pytanie” to cytat ze sztuki „Hamlet” autorstwa Williama Szekspira. Hasłem jest nazwisko autora.",
 		"tips": [
-			"Kto to napisał?"
+			"(…), oto jest pytanie",
+			"Jak brzmi nazwisko autora?"
 		]
 	},
 	{
@@ -104,7 +112,8 @@
 		"key": "odwar",
 		"answerDescription": "Symbole na obrazku przestawione są w takim samym układzie jak ten, który stosowany jest w klawiaturze komputerowej. Wskazuje to na przypisanie liter do znaków. Kolejne znaki w pierwszym wierszu to QWERTY...",
 		"tips": [
-			"Klawiatury wyglądają wszędzie tak samo."
+			"QWERTY",
+			"Popatrz na klawiaturę i dopasuj symbole"
 		]
 	},
 	{
@@ -113,7 +122,8 @@
 		"key": "bomba",
 		"answerDescription": "Rozwiązanie sudoku 6x6 pozwala odczytać symbole (a przez to – liczby) odpowiadające poszczególnym kluczom. Każdemu kluczowi przypisane są dwie liczby – wskazują one, które litery z klucza należy przeczytać, aby uzyskać rozwiązanie.",
 		"tips": [
-			"Sudoku wskazuje konkretne litery."
+			"Rozwiąż sudoku i sprawdź, na jakie cyfry składają się A. B. i C.",
+			"Weź wskazane litery z 3 kluczy"
 		]
 	},
 	{
@@ -122,7 +132,8 @@
 		"key": "gaz",
 		"answerDescription": "Zmieniając kolejność liter w środkowym kluczu w taki sam sposób jak w środkowym napisie, uzyskuje się rozwiązanie.",
 		"tips": [
-			"Jeden klucz nie jest w odpowiedniej kolejności."
+			"Zwróć uwagę na {zlkuc.11}",
+			"Złóż klucze w jedno słowo"
 		]
 	},
 	{
@@ -131,7 +142,7 @@
 		"key": "motyka",
 		"answerDescription": "Rozwiązanie jest zapisane przy użyciu znaków alfabetu Braille'a.",
 		"tips": [
-			"Można to czytać nie widząc."
+			"Sprawdź alfabet Braille'a"
 		]
 	},
 	{
@@ -140,7 +151,8 @@
 		"key": "syrena",
 		"answerDescription": "Po połączeniu kropek widać słonia. Według popularnej teorii słonie najbardziej boją się myszy.",
 		"tips": [
-			"Taki wielki a przeszkadza mu taka mała."
+			"Połącz kropki",
+			"Malutkie zwierzątko z ogonem"
 		]
 	},
 	{
@@ -149,7 +161,8 @@
 		"key": "lot",
 		"answerDescription": "Jest to gra typu mastermind, tylko z literami zamiast klasycznych kolorów. Istnieje kilka dróg prowadzących do rozwiązania: można zacząć od porównania księgi z ostatnią linijką, następnie księgi i egoizmu, a później – klucza 14 z egoizmem.",
 		"tips": [
-			"Mastermind!"
+			"Klucz 14 zawiera 5 z 6 liter rozwiązania",
+			"W rozwiązaniu występuje litera „E”"
 		]
 	},
 	{
@@ -158,7 +171,8 @@
 		"key": "dopalacz",
 		"answerDescription": "Rysunek przedstawia schemat planet Układu Słonecznego – z zaznaczoną czwartą planetą.",
 		"tips": [
-			"W tym układzie jesteśmy na trzeciej planecie."
+			"Układ słoneczny",
+			"Moją Wolę Znaj Matole, Jak Się Uprę Nie (Pozwolę)"
 		]
 	},
 	{
@@ -167,7 +181,7 @@
 		"key": "molekuła",
 		"answerDescription": "Rozwiązanie zostało zapisane w dużym rozciągnięciu, tak że da się je odczytać jedynie po zbliżeniu książki do nosa i nachyleniu jej pod dużym kątem.",
 		"tips": [
-			"oko i zbliż do nosa.\n\nZamknij"
+			"Pochyl książkę i przyjrzyj się dokładnie"
 		]
 	},
 	{
@@ -176,7 +190,8 @@
 		"key": "lustro",
 		"answerDescription": "Przypisując literom kolejne liczby, można obliczyć odległość pomiędzy literami – czyli różnicę przypisanych im liczb. Po zsumowaniu wszystkich różnic otrzymuje się rozwiązanie.",
 		"tips": [
-			"Litery mogą być daleko od siebie.\nA jak daleko mogą być słowa?"
+			"Licz od 0: między literami D-M jest 11 znaków",
+			"Ile znaków brakuje między kolejnymi literami kluczy?"
 		]
 	},
 	{
@@ -185,7 +200,9 @@
 		"key": "port",
 		"answerDescription": "Klawiatura telefonu przypisuje każdej cyfrze kilka liter. Przypisując literom i kluczom odpowiadające im cyfry i ciągi liczbowe, uzyskuje się numer telefonu stanowiący hasło.",
 		"tips": [
-			"Klawiatura telefoniczna ma zarówno litery jak i cyfry."
+			{
+				"image": "dziennik29-20.png"
+			}
 		]
 	},
 	{
@@ -194,7 +211,8 @@
 		"key": "stos",
 		"answerDescription": "Trójki liczb pod tekstem wskazują, które litery należy przeczytać. Kolejne liczby w trójce opisują: wiersz, słowo i literę.",
 		"tips": [
-			"Każda litera wiersza ma swój adres."
+			"Szyfr Arnolda",
+			"Linijka-słowo-litera"
 		]
 	},
 	{
@@ -203,7 +221,8 @@
 		"key": "pionki",
 		"answerDescription": "W słowach – wypisanych jedno nad drugim – występują pary liter: pierwsza litera pierwszego słowa łączy się z pierwszą literą drugiego słowa itd. Po połączeniu kropek na obrazku, zgodnie z parami wskazanymi przez słowa, otrzymuje się rozwiązanie.",
 		"tips": [
-			"Połącz litery a zobaczysz cyfry."
+			"Połącz litery w sylaby",
+			"1-2, 2-3, 1-3"
 		]
 	},
 	{
@@ -212,7 +231,8 @@
 		"key": "deficyt",
 		"answerDescription": "Koń szachowy, narysowany w prawym dolnym rogu, porusza się w stronę celu znajdującego się w lewym górnym rogu. Skacząc po cyfrach zgodnie z zasadami szachowymi, koń wskazuje rozwiązanie.",
 		"tips": [
-			"Tylko na jeden sposób ten koń może dotrzeć do celu."
+			"Doprowadź konia do celu (L)",
+			"Podaj ciąg liczbowy ruchu"
 		]
 	},
 	{
@@ -221,19 +241,18 @@
 		"key": "jedwab",
 		"answerDescription": "Na stronie narysowane są połowy liter. Po przyłożeniu prawej krawędzi książki do lustra można odczytać rozwiązanie.",
 		"tips": [
-			"Połowy liter nie widać."
+			"Użyj wskazówki z książki",
+			"Tak, to tak proste 😉"
 		]
 	},
 	{
 		"id": "25",
-		"answer": [
-			"461,01",
-			"461.01"
-		],
+		"answer": ["461,01", "461.01"],
 		"key": "siedem",
 		"answerDescription": "Gdy klucze zostaną wpisane w pola, zaznaczone pola wskażą nazwy trzech liczb: stałej matematycznej, stosunku podziału oraz zwykłej liczby. Po wpisaniu tych liczb w pola na dole i obliczeniu ich iloczynu uzyskuje się rozwiązanie.",
 		"tips": [
-			"Nie zaokrąglaj żadnej z tych trzech liczb."
+			"Π*φ*2",
+			"Oblicz równanie"
 		]
 	},
 	{
@@ -242,7 +261,8 @@
 		"key": "dwa",
 		"answerDescription": "W obrazku kota są umieszczone napisy: martwy i żywy. Jest to nawiązanie do eksperymentu myślowego opublikowanego przez Erwina Schrödingera.",
 		"tips": [
-			"Właściciel tego kota zawsze trzymał go w pojemniku."
+			"Poszukaj hasła, na które wskazuje obrazek na środku",
+			"Martwy-żywy kot"
 		]
 	},
 	{
@@ -251,7 +271,8 @@
 		"key": "pięć",
 		"answerDescription": "Każdej części ciała przypisana jest liczba. Każdy sektor to opis rysunku według schematu. Schematem są trzy pary liczb: liczba wystąpień części ciała i liczba oznaczająca tę część. Rozwiązaniem jest analogiczny opis dolnego sektora.",
 		"tips": [
-			"Każdy sektor to trzy pary liczb opisujących go."
+			"Podziel sektory na 3 równe części i poszukaj wzorca",
+			"2x czaszka = 23; 1x żebro = 15; 2x stopa = 26"
 		]
 	},
 	{
@@ -260,7 +281,8 @@
 		"key": "tlen",
 		"answerDescription": "Należy potraktować rysunek, jakby był schematem wyświetlacza LED. Zapisując nań kolejne cyfry wskazane przez klucze, otrzymuje się zbiór liczb, które należy zsumować, aby poznać rozwiązanie.",
 		"tips": [
-			"Wygląda jak wyświetlacz LED."
+			"Wyświetlacz siedmiosegmentowy",
+			"Zsumuj wartość kluczy z wyświetlacza"
 		]
 	},
 	{
@@ -269,7 +291,8 @@
 		"key": "prom",
 		"answerDescription": "Należy przyłożyć ołówek we wskazanym miejscu. Światło (na przykład z latarki w komórce) świecące ze wskazanych miejsc spowoduje, że ołówek rzuci cień na kolejne liczby.",
 		"tips": [
-			"Każda rzecz rzuca cień, gdy na nią poświecić."
+			"Użyj latarki w telefonie w odpowiedni sposób",
+			"Ważna jest pierwsza zacieniona liczba (AxBxC)"
 		]
 	},
 	{
@@ -278,7 +301,8 @@
 		"key": "etap",
 		"answerDescription": "Należy złożyć narożniki dwóch kolejnych stron książki – tak, aby uzupełnić dziurę w rysunku. Złożone obrazki utworzą liczbę będącą hasłem.",
 		"tips": [
-			"Brakujący trójkąt jest kilka stron dalej."
+			"Spróbuj zagiąć prawy górny róg odpowiednich stron",
+			"Jaką liczbę widzisz?"
 		]
 	},
 	{
@@ -287,7 +311,8 @@
 		"key": "grzbiet",
 		"answerDescription": "Klucze wskazują, którym symbolom należy przypisać które litery. W rozwiązaniu użyty jest symbol oznaczający literę M, ale umieszczony do góry nogami. Należy potraktować go zatem jako W.",
 		"tips": [
-			"Niektóre symbole są do góry nogami."
+			"Dopasuj symbole do liter",
+			"M to do góry nogami W"
 		]
 	},
 	{
@@ -296,7 +321,8 @@
 		"key": "rozpad",
 		"answerDescription": "Każdy ciąg składa się z pierwszych liter znanych ciągów słów. Są to kolejno: dni tygodnia (poniedziałek, wtorek...), liczby (jeden, dwa...) oraz miesiące (styczeń, luty...).",
 		"tips": [
-			"To są ciągi prostych rzeczy, których uczysz się już jako dziecko."
+			"Litery wiążą się z upływem czasu",
+			"PWŚCPS_ (7), JDTCPSSO9_ (10), SLMKMCLSWPL_(12)"
 		]
 	},
 	{
@@ -305,16 +331,24 @@
 		"key": "lina",
 		"answerDescription": "Na końcu książki, w rozdziale: „Notatki”, są do wycięcia takie same kształty. Gdy zostaną ułożone we wskazanych miejscach, dodatkowe linie utworzą liczby stanowiące hasło.",
 		"tips": [
-			"Liczą się tylko nowe linie."
+			"Zwróć uwagę na dodatkowe linie na krawędziach",
+			"Czytaj góra-dół i lewa-prawa (4 cyfry)"
 		]
 	},
 	{
 		"id": "34",
 		"answer": "zculk",
 		"key": "długopis",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/wormroot/"
+			}
+		],
 		"answerDescription": "Pod wskazanym adresem znajduje się film, na którym jasny punkt obrysowuje kształt klucza.",
 		"tips": [
-			"Jaki kształt obrysowuje świecący punkt?"
+			"To mi przypomina jakiś kształt…",
+			"Przekręć głowę w prawo i przyjrzyj się uważnie, co to za kształt"
 		]
 	},
 	{
@@ -323,7 +357,8 @@
 		"key": "dzień",
 		"answerDescription": "Patrząc pod światło przez jasne okienka lub wycinając je, widać litery na następnej stronie. Litery te – czytane kolejno – utworzą rozwiązanie.",
 		"tips": [
-			"Szkoda, że dziennik nie jest prowadzony na przezroczystym papierze..."
+			"Spróbuj spojrzeć pod światło",
+			"Weź stronę z zagadką i następującą po niej"
 		]
 	},
 	{
@@ -332,7 +367,8 @@
 		"key": "on",
 		"answerDescription": "Na grzbiecie książki umieszczony jest napis zapisany alfabetem Morse'a. Po transkrypcji uzyskuje się rozwiązanie.",
 		"tips": [
-			"Książka też ma grzbiet."
+			"Kod Morse'a",
+			"Jeżeli słowo nie ma sensu, obróć książkę"
 		]
 	},
 	{
@@ -341,7 +377,8 @@
 		"key": "ostatni",
 		"answerDescription": "Klucze należy przetłumaczyć na odpowiednie języki (angielski, niemiecki, polski). Łącznie dają rozwiązanie.",
 		"tips": [
-			"Kluczem jest też język."
+			"Zwróć uwagę na języki",
+			"Przetłumacz każdy klucz na odpowiedni język"
 		]
 	},
 	{
@@ -350,7 +387,8 @@
 		"key": "płaz",
 		"answerDescription": "Trzeba odneleźć zagadki, w których występują pokazane na tej stronie symbole (symbole te pojawiają się we wcześniejszych i późniejszych zagadkach). Po wymnożeniu numerów zagadek, w których pojawiły się symbole, uzyskuje się rozwiązanie.",
 		"tips": [
-			"Trzeba szukać od początku do końca."
+			"Poszukaj symboli na stronach z numerem zagadki",
+			"Użyj równania, aby uzyskać wynik"
 		]
 	},
 	{
@@ -359,7 +397,8 @@
 		"key": "akr",
 		"answerDescription": "Po zagięciu strony – tak, aby wzór na górze dopełnił obrazek – z symboli poniżej powstaną litery stanowiące rozwiązanie.",
 		"tips": [
-			"Poskładaj wzór na górze w całość."
+			"Trzeba je jakoś połączyć..",
+			"Zegnij stronę tak, aby symbol na górze był cały"
 		]
 	},
 	{
@@ -368,7 +407,8 @@
 		"key": "parzyste",
 		"answerDescription": "Należy przeczytać litery kluczy naprzemiennie – tak, jakby słowa zazębiały się.",
 		"tips": [
-			"Co robią zęby kół zębatych?"
+			"Koła w zębatce działają naprzemienne",
+			"Spróbuj zrobić to samo z literami kluczy"
 		]
 	},
 	{
@@ -377,7 +417,8 @@
 		"key": "lipa",
 		"answerDescription": "Aby odczytać pięć cyfr tworzących rozwiązanie, należy przypatrzeć się kolejnym fragmentom rysunku. Pogrubione fragmenty linii wskazują istotne fragmenty rysunku.",
 		"tips": [
-			"Tylko fragmenty linii są pogrubione."
+			"Wyświetlacz siedmiosegmentowy",
+			"Nanieś wzorzec z dołu na siatkę i sprawdź, co widzisz"
 		]
 	},
 	{
@@ -386,7 +427,8 @@
 		"key": "liść",
 		"answerDescription": "Symbole (do ich transkrypcji należy wykorzystać opis z zagadki 11) wskazują dwuliterowe skróty nazw dni tygodnia przypisane do dat. Należy sprawdzić, w które dni tygodnia wypadły pozostałe dwie daty.",
 		"tips": [
-			"Symbole były na stronie 11, ale kalendarz musisz mieć swój..."
+			"Te cyfry na coś wskazują…",
+			"Jakie dni tygodnia odpowiadają tym datom?"
 		]
 	},
 	{
@@ -395,7 +437,8 @@
 		"key": "odwrotnie",
 		"answerDescription": "Każda liczba składa się z dwóch części opisujących łącznie oba przypisane słowa. Pogrubiona część to całkowita liczba liter; dalsza część wskazuje liczbę wystąpień litery I (i). Wymnożenie tych wartości daje rozwiązanie.",
 		"tips": [
-			"Policz litery i litery."
+			"Zwróć uwagę, że część liczby jest pogrubiona, część nie – co osobno mogą oznaczać?",
+			"Kości + czaszka = 12; I = 1"
 		]
 	},
 	{
@@ -404,16 +447,18 @@
 		"key": "uskok",
 		"answerDescription": "Symbole są strzałkami kierunkowymi: l – lewo, g – góra, p – prawo, d – dół. Litery na dole to opis kolejnych strzałek (czytając od góry).",
 		"tips": [
-			"Te symbole chcą coś pokazać."
+			"Zwróć uwagę na kierunki",
+			"Lewa, Prawa, Góra, Dół"
 		]
 	},
 	{
 		"id": "45",
-		"answer": "021882",
+		"answer": "802845",
 		"key": "obłok",
 		"answerDescription": "Dla każdego układu ustala się, co pokaże wskazówka, i wymnaża wskazane liczby. Kierunek obrotu koła pokazuje strzałka, ale – zgodnie z informacją z kluczy – kołami o numerach parzystych należy kręcić w przeciwną stronę.",
 		"tips": [
-			"Kręć 2. i 4. w przeciwną stronę."
+			"W którą liczbę uderzy ostatnie koło?",
+			"Pamiętaj, że koło zębate, które obraca się zgodnie z ruchem wskazówek zegara, powoduje, że drugie koło zębate obraca się przeciwnie do ruchu wskazówek zegara"
 		]
 	},
 	{
@@ -422,7 +467,8 @@
 		"key": "światła",
 		"answerDescription": "Cyfry są przyporządkowane do pierwszych liter słów. Gdy – analogicznie – zostaną przypisane do kluczy, utworzą rozwiązanie.",
 		"tips": [
-			"Ważne są tylko pierwsze litery."
+			"BARK: 8, BIODRO: 8",
+			"B=8, S=4…"
 		]
 	},
 	{
@@ -431,7 +477,8 @@
 		"key": "wiek",
 		"answerDescription": "Obrazki górny i dolny różnią się w trzech miejscach. Współrzędne tych miejsc, czytane kolejno, utworzą rozwiązanie.",
 		"tips": [
-			"Znajdź trzy różnice."
+			"Znajdź 3 różnice (współrzędne góra-dół)",
+			"KO…"
 		]
 	},
 	{
@@ -440,7 +487,10 @@
 		"key": "eon",
 		"answerDescription": "Przytoczony fragment pochodzi z tekstu o czasie. To podpowiedź, aby czarne kreski przy lewej krawędzi słupa potraktować jako wskazówki zegarów.",
 		"tips": [
-			"Arystoteles powiedział jak rozumieć znaki na lewej krawędzi filara."
+			"Rozwiąż zagadkę na podstawie tekstu i przyjrzyj się symbolom obok",
+			{
+				"image": "dziennik29-48.png"
+			}
 		]
 	},
 	{
@@ -449,7 +499,8 @@
 		"key": "chód",
 		"answerDescription": "Symbole (do ich transkrypcji należy użyć opisu z zagadki 11) przypisują liczby literom. Rozwiązaniem są liczby przypisane wskazanym kluczom.",
 		"tips": [
-			"Litery już umiesz rozkodować, teraz pora na cyfry."
+			"Gdzieś już widziałem/am te symbole…",
+			"Jaka jest wartość liczbowa dla kluczy poniżej?"
 		]
 	},
 	{
@@ -458,16 +509,24 @@
 		"key": "zwierzę",
 		"answerDescription": "Kolejne pary wierszy są połowami zapisów liczbowych w systemie rzymskim. Po zsunięciu wierszy – tak, aby utworzyły pełne liczby – należy zsumować wszystkie zapisy.",
 		"tips": [
-			"Przesuwaj, aż zobaczysz 5 liczb w systemie rzymskim."
+			"I, V, X, L, C, D, M",
+			"Przesuń i dodaj symbole z co drugiego rzędu"
 		]
 	},
 	{
 		"id": "51",
-		"answer": "6383",
+		"answer": "3742",
 		"key": "słońce",
+		"links": [
+			{
+				"label": "Zagadka multimedialna (treść zmieniona ze względu na tłumaczenie)",
+				"url": "https://youtu.be/_mefW0zIkYA"
+			}
+		],
 		"answerDescription": "Pod podanym adresem internetowym znajduje się nagranie liczb wraz z wizualizacją ich fal dźwiękowych. Na tej podstawie obrazowi z zagadki przypisuje się kolejne cyfry tworzące rozwiązanie.",
 		"tips": [
-			"Porównaj obraz dźwięków z zapisem z dziennika."
+			"Zwróć uwagę na schemat i na to, co jest istotne",
+			"~_~_~_~"
 		]
 	},
 	{
@@ -476,7 +535,8 @@
 		"key": "głos",
 		"answerDescription": "Każdemu z kluczy należy przypisać słowo o przeciwnym znaczeniu. W ten sposób powstaje pytanie o pierwszego człowieka na księżycu. Napis na dole wskazuje, że chodzi o datę roczną lądowania.",
 		"tips": [
-			"Kiedy wydarzyło się to, co zostało opisane przeciwieństwami?"
+			"Na co składają się przeciwieństwa?",
+			"Podaj rok"
 		]
 	},
 	{
@@ -485,7 +545,8 @@
 		"key": "lód",
 		"answerDescription": "Po zamalowaniu kratek – według wskazanych współrzędnych – powstaje obrazek wieży szachowej. Rozwiązaniem jest bierka oddalona od niej o 2 pionki.",
 		"tips": [
-			"Zamalowane kratki wygladają jak z szachownicy."
+			"Zacieniuj odpowiednie pola i sprawdź, co przedstawia obrazek",
+			"Jaka figura znajduje się {klucz26} {klucz22} dalej?"
 		]
 	},
 	{
@@ -494,7 +555,8 @@
 		"key": "ciepło",
 		"answerDescription": "Należy przejść od jednego obrazka reprezentującego czas do drugiego obrazka reprezentującego czas, ale po drodze skręcić w stronę obrazka DNA, aby uniknąć przejścia przez obrazek symbolizujący śmierć. Rozwiązaniem są numery tych obrazków.",
 		"tips": [
-			"Szukaj dna na górze i uniknij śmierci."
+			"Znajdź elementy zagadki w obrazkach",
+			"Do jakich cyfr się odwołują?"
 		]
 	},
 	{
@@ -503,16 +565,18 @@
 		"key": "wodór",
 		"answerDescription": "Na tablicy należy odnaleźć słowa, których opisy uzyskamy po wstawieniu kluczy z poprzednich zagadek. Obok każdego z tych słów (to: mrok, bieg, echo) znajduje się liczba dwucyfrowa. Liczby te po wymnożeniu dają rozwiązanie.",
 		"tips": [
-			"Niektóre słowa ukryte są pionowo."
+			"Znajdź klucze wraz z numeracją",
+			"Użyj równania i podaj wynik"
 		]
 	},
 	{
 		"id": "56",
 		"answer": "nelt",
-		"key": "Oni nas widzą...",
+		"key": "oni nas widzą",
 		"answerDescription": "Pod wpływem ciepła lód roztapia się, tworząc wodę. Gdy z wody zostanie usunięty wodór, otrzymuje się tlen.",
 		"tips": [
-			"Najpierw fizyka, potem chemia."
+			"H2O",
+			"Co pozostaje po odjęciu wodoru, w stanie lotnym?"
 		]
 	},
 	{
@@ -521,16 +585,18 @@
 		"key": "znak",
 		"answerDescription": "Rysując zgodnie z opisem, jakby były to kroki po kratkach kartki zeszytu, wraz z długościami kresek otrzymuje się rysunek rozwiązania.",
 		"tips": [
-			"To jest przepis na rysunek."
+			"Skala nie ma znaczenia",
+			"Spróbuj narysować na kartce w kratkę"
 		]
 	},
 	{
 		"id": "58",
-		"answer": "hcud",
+		"answer": ["namcap BUL hcud", "hcud", "namcap"],
 		"key": "jard",
 		"answerDescription": "Po zamalowaniu pól z kropką widoczny będzie obrazek ducha z gry „Pacman”.",
 		"tips": [
-			"Zamaluj kropki."
+			"Coś w rodzaju malowania po numerach",
+			"Użyj kolorowych kredek i zobacz, co przedstawia obraz"
 		]
 	},
 	{
@@ -539,7 +605,8 @@
 		"key": "rok",
 		"answerDescription": "Po wpisaniu kluczy w odpowiednie miejsca należy przesunąć każdą literę na dno zawierającej ją dziury – zgodnie z podpowiedzią o grawitacji. Niektóre litery wypadną poza kartkę, pozostałe zaś, czytane kolejno (wersami), dadzą rozwiązanie.",
 		"tips": [
-			"Pod niektórymi literami jest bezdenna przepaść..."
+			"Jak grawitacja oddziałuje na litery?",
+			"Pozbądź się 2 liter i zamień je miejscami"
 		]
 	},
 	{
@@ -548,7 +615,8 @@
 		"key": "wenus",
 		"answerDescription": "Należy przewertować książkę od początku, patrząc na lewy dolny róg lewych stron. Utworzy ona wówczas kineograf (ang. flipbook), który wskaże kształt litery W. Po zsumowaniu liczb z miejsc, które leżą na linii wskazanego kształtu, otrzymuje się rozwiązanie.",
 		"tips": [
-			"Kineograf wskazuje interesujące liczby."
+			"Zwróć uwagę na lewy dolny róg podczas kartkowania",
+			"Ruch kropki sugeruje schemat poruszania się"
 		]
 	},
 	{
@@ -557,27 +625,28 @@
 		"key": "monolit",
 		"answerDescription": "Długość ścieżki dźwiękowej zapisanej na płycie CD wynosi do 74 minut. Położywszy płytę w wyznaczonym miejscu, wzdłuż jej krawędzi można odczytać rozwiązanie.",
 		"tips": [
-			"Połóż tu coś, co trwa dokładnie 74 minuty."
+			"Poszukaj hasła „74min”",
+			"Przyłóż i zobacz, jakie hasło jest na obrzeżu"
 		]
 	},
 	{
 		"id": "62",
-		"answer": "7,422",
+		"answer": ["6,422", "6.422", "7,422", "7.422"],
 		"key": "myśl",
 		"answerDescription": "Rozwiązaniem jest okres obiegu Wenus wokół słońca, czyli rok na Wenus, wyrażony w ziemskich dniach.",
 		"tips": [
-			"Ile trwa dni?"
+			"Poszukaj hasła, które wynika z klucza",
+			"~~~’~"
 		]
 	},
 	{
 		"id": "63",
 		"answer": "ym ot ino",
 		"key": "Congratulations!",
-		"d29key": "Gratulacje!",
 		"answerDescription": "Po wypisaniu kluczy oznaczone ciemnymi symbolami litery utworzą rozwiązanie.",
 		"specialResult": "d29-1-finale",
 		"tips": [
-			"Tylko niektóre litery warto czytać."
+			"Wróć do zagadki nr 16"
 		]
 	}
 ]

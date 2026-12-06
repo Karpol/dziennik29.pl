@@ -4,11 +4,20 @@ import { devtools } from 'zustand/middleware';
 
 export type Answer = string | string[] | { value: string; customValidator: string };
 
+export type Tip = string | { text?: string; image: string };
+
+export interface IPuzzleLink {
+	label: string;
+	url: string;
+}
+
 export interface IPuzzle {
 	id: string;
 	answer: Answer;
 	key: string;
-	tips?: string[];
+	tips?: Tip[];
+	note?: string;
+	links?: IPuzzleLink[];
 	error?: string;
 	specialResult?: string;
 }
@@ -18,6 +27,7 @@ interface IGameData {
 	puzzles: Array<IPuzzle>;
 	totalPages: number;
 	result: string;
+	resultImage: string | null;
 	correctAnswer: boolean;
 	specialResult: string | null;
 }
@@ -27,6 +37,7 @@ const initialState: IGameData = {
 	puzzles: [],
 	totalPages: 0,
 	result: '',
+	resultImage: null,
 	correctAnswer: false,
 	specialResult: null,
 };

@@ -10,10 +10,10 @@
 	{
 		"id": "64",
 		"answer": "azcęt",
-		"key": "pól",
+		"key": "pół",
 		"tips": [
-			"Niedawno padał deszcz.",
-			"7 kolorów w jednym miejscu... Hm, gdzie ja to widziałem?"
+			"zestaw razem kolory",
+			"wychodzi po deszczu"
 		]
 	},
 	{
@@ -21,7 +21,8 @@
 		"answer": "ćśonozcńoksein",
 		"key": "pionek",
 		"tips": [
-			"Spróbuj spojrzeć na to zadanie z innej perspektywy."
+			"symbole matematyczne",
+			"obróć o 90°"
 		]
 	},
 	{
@@ -29,8 +30,8 @@
 		"answer": "tseg",
 		"key": "róż",
 		"tips": [
-			"Kiedy to czytam, w głowie słyszę szum radiostacji.",
-			"Treść tych słów nie ma dla nas żadnego znaczenia."
+			"wszystko czego potrzebujesz, znajduje się na tej stronie",
+			"ostatnie słowa"
 		]
 	},
 	{
@@ -38,8 +39,8 @@
 		"answer": "kenyr",
 		"key": "ręcznik",
 		"tips": [
-			"Położenie kropel nie jest przypadkowe, może przydać Ci się ołówek.",
-			"Z fragmentów słów powstają nowe słowa."
+			"coś mi to przypomina…",
+			"połącz połowy ze sobą"
 		]
 	},
 	{
@@ -47,7 +48,8 @@
 		"answer": "072",
 		"key": "bez",
 		"tips": [
-			"Twój szacunek do książki blokuje rozwiązanie. Zapomnij o manierach i po prostu przypraw temu osłu uszy!"
+			"spróbuj zgiąć",
+			"lew róg - prawy róg - oba rogi"
 		]
 	},
 	{
@@ -55,7 +57,8 @@
 		"answer": "063",
 		"key": "łoże",
 		"tips": [
-			"Te ptaszki wyglądają podobnie, ale każdy z nich jest inny. Możesz to nawet zmierzyć."
+			"przyjrzyj się uważnie liniom",
+			"stopnie"
 		]
 	},
 	{
@@ -63,15 +66,17 @@
 		"answer": "069",
 		"key": "kod",
 		"tips": [
-			"Liczby to nie wszystko. Na kompasie są też inne znaki."
+			"kompas",
+			"zsumuj kierunki"
 		]
 	},
 	{
 		"id": "71",
 		"answer": "raimzeb",
-		"key": "kresowy",
+		"key": "kreskowy",
 		"tips": [
-			"Niektóre litery mają inną wagę."
+			"pogrubione",
+			"połącz ze sobą"
 		]
 	},
 	{
@@ -79,7 +84,8 @@
 		"answer": "dop",
 		"key": "wykopaliska",
 		"tips": [
-			"Szukaj tego, co zawsze jest na dole, lecz w słowach staje na samym przedzie."
+			"te słowa coś mają wspólnego",
+			"przedrostek"
 		]
 	},
 	{
@@ -87,7 +93,8 @@
 		"answer": "nelt",
 		"key": "telefon",
 		"tips": [
-			"Nadaj kształt temu, czego na stronie brakuje."
+			"przyjrzyj się uważnie",
+			"obróć głowę"
 		]
 	},
 	{
@@ -95,7 +102,8 @@
 		"answer": "lenut",
 		"key": "klawisze",
 		"tips": [
-			"Zabaw się w cenzora. Zakryj to, co zbędne, a ukryty przekaz wyjdzie na jaw."
+			"spróbuj zgiąć lub zasłonić",
+			"odpowiedź jest na środku"
 		]
 	},
 	{
@@ -103,7 +111,8 @@
 		"answer": "29321",
 		"key": "niezbadane",
 		"tips": [
-			"Ta książka to prawdziwe dzieło sztuki. Twórcy wykonali kawał wielkiej roboty, ale Ty nie znasz nawet ich imion..."
+			"poszukaj w książce",
+			"co wychodzi ze wzoru?"
 		]
 	},
 	{
@@ -111,16 +120,19 @@
 		"answer": "adazsor",
 		"key": "ryt",
 		"tips": [
-			"Ci wojownicy znaleźli się na stronach dziennika. Ale to nie jest ich pole bitwy."
+			{
+				"image": "przebudzenie-76.png"
+			},
+			"jak nazywa się ten specjalny ruch?"
 		]
 	},
 	{
 		"id": "77",
-		"answer": "924040",
+		"answer": ["92404", "924040"],
 		"key": "terrazyt",
 		"tips": [
-			"Właściciel tej walizki nie grzeszył kreatywnością przy wyborze kodu.",
-			"Gdzieś w tym dzienniku widziałem informacje o właścicielu walizki."
+			"poszukaj odpowiedzi w książce",
+			"happy birthday! (DMYY)"
 		]
 	},
 	{
@@ -128,7 +140,8 @@
 		"answer": "tal ots",
 		"key": "kropki",
 		"tips": [
-			"Słyszysz? To teraz dmuchaj!"
+			"wciśnij klawisze",
+			"https://onlinetonegenerator.com/dtmf.html"
 		]
 	},
 	{
@@ -136,7 +149,10 @@
 		"answer": "einatszor",
 		"key": "zakaz",
 		"tips": [
-			"Nie czytaj linijka po linijce. Spróbuj inaczej."
+			{
+				"image": "przebudzenie-79.png"
+			},
+			"wszystko czego potrzebujesz, znajduje się na tej stronie"
 		]
 	},
 	{
@@ -144,7 +160,8 @@
 		"answer": "854297992",
 		"key": "jod",
 		"tips": [
-			"Coś tu nie gra. Sprawdź w encyklopedii lub w internecie."
+			"podaj właściwą odpowiedź",
+			"prawdziwą odpowiedź"
 		]
 	},
 	{
@@ -152,7 +169,8 @@
 		"answer": "metsysoke",
 		"key": "woda",
 		"tips": [
-			"Słowom potrzebne są tylko litery."
+			"brak mi słów...",
+			"zwróć uwagę na litery"
 		]
 	},
 	{
@@ -163,7 +181,8 @@
 		},
 		"key": "wysokość",
 		"tips": [
-			"Wygląda na to, że to czyjś plan dnia."
+			"rozdziel liczby na pół",
+			"teraz jest…"
 		]
 	},
 	{
@@ -171,7 +190,8 @@
 		"answer": "882",
 		"key": "dziennik",
 		"tips": [
-			"Odbicie."
+			"pomnóż",
+			"co jest na spodzie?"
 		]
 	},
 	{
@@ -179,24 +199,26 @@
 		"answer": "agla",
 		"key": "siarka",
 		"tips": [
-			"Te stworzenia pochodzą z tej samej listy."
+			"zodiak",
+			"pomiędzy nimi znajdują się…"
 		]
 	},
 	{
 		"id": "85",
-		"answer": "pdpdldp",
+		"answer": ["PDPDLDP", "pdpdldp"],
 		"key": "portal",
 		"tips": [
-			"Przełóż plan ucieczki na litery."
+			"znajdź ścieżkę",
+			"RDL…."
 		]
 	},
 	{
 		"id": "86",
-		"answer": "ńałhcto",
+		"answer": ["noivilbo", "ńałhcto"],
 		"key": "baterie",
+		"note": "Link do zagadki: go.to.unexplored.city",
 		"tips": [
-			"Doskonale wiesz, gdzie musisz to wpisać.",
-			"To, że w pokoju jest ciemno, wcale nie znaczy, że nic tam nie ma."
+			"kliknij w link"
 		]
 	},
 	{
@@ -204,7 +226,8 @@
 		"answer": "ecwonam",
 		"key": "czerwony",
 		"tips": [
-			"Przyjrzyj się uważnie. Podpowiedź została już podana."
+			"wszystko czego potrzebujesz, znajduje się na tej stronie",
+			"1 kolumna"
 		]
 	},
 	{
@@ -212,25 +235,31 @@
 		"answer": "jatut",
 		"key": "niebieska",
 		"tips": [
-			"Nie szukaj ukrytego sensu."
+			"dosłownie"
 		]
 	},
 	{
 		"id": "89",
-		"answer": "033",
+		"answer": "0233",
 		"key": "szerokość",
 		"tips": [
-			"Linijka już w ruch? Świetnie, jesteś w połowie drogi! Pamiętaj jednak, że rzeczywisty posąg jest większy niż ten na obrazku.",
-			"Poszukaj obiektów, które pomogą Ci określić skalę."
+			"gdzie się podział cokół posążka…",
+			"proporcje"
 		]
 	},
 	{
 		"id": "90",
-		"answer": "maerd",
+		"answer": "ajsim",
 		"key": "cynk",
-		"d29answer": "ajsim",
+		"links": [
+			{
+				"label": "Zagadka multimedialna (treść zmieniona ze względu na tłumaczenie)",
+				"url": "https://www.canva.com/design/DAGymrefC3s/BX1QpRpxWN1Msvp__yYr4Q/watch"
+			}
+		],
 		"tips": [
-			"Na pewno kojarzysz te obiekty. Zostały już wcześniej wspomniane."
+			"sprawdź, na co wskazują współrzędne",
+			"gdzieś widziałem te obrazki…."
 		]
 	},
 	{
@@ -238,17 +267,24 @@
 		"answer": "aktsup",
 		"key": "czytaj",
 		"tips": [
-			"Nie wszystkie litery są nam potrzebne. Które odrzucić? Przydałby się tu jakiś szablon."
+			{
+				"image": "przebudzenie-91.png"
+			},
+			"spróbuj znaleźć odpowiednie litery na podstawie zaznaczonego fragmentu kodu QR"
 		]
 	},
 	{
 		"id": "92",
 		"answer": "mutnauq",
 		"key": "żółty",
-		"d29answer": "tnakw",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/entrance/"
+			}
+		],
 		"tips": [
-			"Błądzenie po labiryncie po omacku do niczego nie prowadzi. Najlepiej zrobisz, rozrysowując mapę.",
-			"Skoro błądzisz po omacku, zaufaj dotykowi. Kto wie, może te stare ściany mają drugie dno?"
+			"rozwiązanie znajduje się na końcu"
 		]
 	},
 	{
@@ -256,7 +292,8 @@
 		"answer": "arksi",
 		"key": "czerwona",
 		"tips": [
-			"Nie komplikuj tego. Masz już wszystko, czego potrzebujesz."
+			"co mają wspólnego tekst na dole i symbole?",
+			"interesują Cię górne znaki"
 		]
 	},
 	{
@@ -264,7 +301,8 @@
 		"answer": "43134",
 		"key": "niebieski",
 		"tips": [
-			"Rulon? A gdyby tak naprawdę zwinąć tę stronę w rulon?"
+			"litery z hasła z 79 znajdują się na stronie i prowadzą do celu",
+			"zwiń stronę i zobacz, gdzie prowadzi hasło"
 		]
 	},
 	{
@@ -272,16 +310,17 @@
 		"answer": "04-",
 		"key": "brązowa",
 		"tips": [
-			"Jaką liczbę wskazuje termometr?",
-			"Celsjusz i Fahrenheit mierzą temperaturę inaczej. Ale w pewnym miejscu ich skale mają punkt wspólny."
+			"fahrenheit = celsius"
 		]
 	},
 	{
 		"id": "96",
 		"answer": "yrutrot",
 		"key": "wygnij",
+		"note": "Errata do zagadki 96: 4< 2> 2> 2> 4< 6>",
 		"tips": [
-			"Szukaj tam, gdzie ta litera zagubiła się w rzędzie pozostałych."
+			"to są kierunki poruszania",
+			"ABCDEFGHIJKLŁMNOPORSTWUXYZ"
 		]
 	},
 	{
@@ -289,7 +328,8 @@
 		"answer": "anorok",
 		"key": "wystawa",
 		"tips": [
-			"Przyda Ci się ołówek."
+			"pokoloruj",
+			"rozwiąż rebus"
 		]
 	},
 	{
@@ -297,7 +337,11 @@
 		"answer": "tsom",
 		"key": "tlen",
 		"tips": [
-			"Po co tutaj szklanka? Być może w połączeniu z kluczem pozwoli zobaczyć zupełnie inny obraz?"
+			{
+				"text": "użyj",
+				"image": "przebudzenie-98.png"
+			},
+			"zastąp litery tymi z odbicia"
 		]
 	},
 	{
@@ -305,7 +349,7 @@
 		"answer": "552",
 		"key": "początek",
 		"tips": [
-			"Pomiary mogą być niedokładne. Wypróbuj sąsiednie liczby, a na pewno Ci się uda."
+			"przyjrzyj się obrazkowi i oblicz"
 		]
 	},
 	{
@@ -313,16 +357,16 @@
 		"answer": "einawikuzsop",
 		"key": "czarna",
 		"tips": [
-			"Znowu te same przedmioty?",
-			"Potrzebujesz zupełnie innych wskazówek. One natychmiast odrzucą to, co niepotrzebne."
+			"usuń zbędne godziny"
 		]
 	},
 	{
 		"id": "101",
-		"answer": "8158",
+		"answer": "158",
 		"key": "Rota",
 		"tips": [
-			"Kod jest na obcięciu stron, ale ukryto go przed prostym spojrzeniem. Po prostu postępuj zgodnie z instrukcją."
+			"złóż książkę i sprawdź, co widzisz",
+			"numery"
 		]
 	},
 	{
@@ -330,7 +374,8 @@
 		"answer": "9145",
 		"key": "azot",
 		"tips": [
-			"Cyfry kodu nie są przypadkowe - każda z nich oznacza konkretną cechę elementów. Znajdź klucz powiązań."
+			"jaki jest wzorzec?",
+			"1 - ilość, 2 - ile różnych, 3 - …"
 		]
 	},
 	{
@@ -338,32 +383,34 @@
 		"answer": "hcarts",
 		"key": "destylacja",
 		"tips": [
-			"54.340661, 10.049839",
-			"O, to wygląda na jakiś szyfr, szyfr na stronach książki... Szyfr książkowy... Nie, durna nazwa."
+			"szyfr Arnolda",
+			"linijka - słowo - litera"
 		]
 	},
 	{
 		"id": "104",
-		"answer": "yhcołw",
+		"answer": ["yhcołW", "yhcołw"],
 		"key": "20000",
 		"tips": [
-			"To wygląda jak flaga."
+			"te kolory coś przypominają"
 		]
 	},
 	{
 		"id": "105",
-		"answer": "enrev zsuiluj",
+		"answer": ["enreV zsuiluJ", "enrev zsuiluj"],
 		"key": "melasa",
 		"tips": [
-			"Fantastyczne! Kto w ogóle mógł wpaść na taki pomysł?"
+			"wyszukaj w przeglądarce hasła",
+			"autor"
 		]
 	},
 	{
 		"id": "106",
-		"answer": "ppllllz",
+		"answer": ["PPLLLLZ", "ppllllz"],
 		"key": "odwaga",
 		"tips": [
-			"Zagrajmy w Tetrisa."
+			"Tetris",
+			"jaka kombinacja ruchów?"
 		]
 	},
 	{
@@ -371,17 +418,17 @@
 		"answer": "tol",
 		"key": "itr",
 		"tips": [
-			"Mam wrażenie, że widzieliśmy już gdzieś podobne figury.",
-			"A4, może być też A5, ale ona z pewnością nam się przyda."
+			"otwórz wszystkie 3 strony na raz lub skopiuj je",
+			"złóż symbole razem"
 		]
 	},
 	{
 		"id": "108",
-		"answer": "7971",
+		"answer": "7871",
 		"key": "ameryk",
 		"tips": [
-			"Pierwszy obrazek wskaże Ci miasto, a drugi doprowadzi do konkretnego miejsca w nim. Prosta matematyka. Zostaje tylko klucz, który odkryje przed Tobą wydarzenie z tamtych lat.",
-			"Potrzebujesz tylko roku."
+			"obróć książkę kilka razy",
+			"jaki rok?"
 		]
 	},
 	{
@@ -389,7 +436,8 @@
 		"answer": "anaimz",
 		"key": "przerost",
 		"tips": [
-			"Czy te litery nie składają się przypadkiem z prostszych elementów?"
+			"zacznij od samego dołu - ile palców potrzebujesz?",
+			"ilość palców = ilość kresek"
 		]
 	},
 	{
@@ -397,7 +445,8 @@
 		"answer": "55",
 		"key": "nora",
 		"tips": [
-			"Po prostu wytęż uwagę."
+			"tekst nie ma znaczenia",
+			"110"
 		]
 	},
 	{
@@ -405,16 +454,17 @@
 		"answer": "aniltok",
 		"key": "sznurek",
 		"tips": [
-			"Jedno serce to jedno życie."
+			"kto ma tyle żyć?",
+			"rozwiąż rebus"
 		]
 	},
 	{
 		"id": "112",
-		"answer": "rotarum",
+		"answer": "murrota",
 		"key": "patyk",
 		"tips": [
-			"Mój dziadek miał inny przepis i składniki. Ale piratom też by się to spodobało.",
-			"Ojej, co oni zrobili z tym kluczem? Czekaj! A co, jeśli ja mam zrobić dokładnie to samo?"
+			"rozwiąż rebus",
+			"{101.zculk} jest od tyłu"
 		]
 	},
 	{
@@ -422,8 +472,8 @@
 		"answer": "einezcanzezrp",
 		"key": "srebro",
 		"tips": [
-			"Czy my już gdzieś nie widzieliśmy tych palców?",
-			"Zagnij palce i przyłóż dłoń. Co widzisz?"
+			"użyj gestów z 109 zagadki",
+			"kolory dłoni mają znaczenie - biały zakrywa czarny i odwrotnie"
 		]
 	},
 	{
@@ -431,16 +481,17 @@
 		"answer": "0071",
 		"key": "papier",
 		"tips": [
-			"Wygląd strony nie jest przypadkowy."
+			"poszukaj mapy w książce",
+			"niektóre hasła brzmią podobnie do kluczy…"
 		]
 	},
 	{
 		"id": "115",
-		"answer": "nilknarf",
+		"answer": ["nilknarF", "nilknarf"],
 		"key": "królik",
 		"tips": [
-			"Nie czas na gry. Zaraz rozpęta się burza.",
-			"Chcesz kolejną podpowiedź? W takim razie wyciągaj sto dolarów."
+			"piorunochron",
+			"Franklin latawiec"
 		]
 	},
 	{
@@ -448,7 +499,8 @@
 		"answer": "wórazc aniark",
 		"key": "wolfram",
 		"tips": [
-			"Dziewczynka."
+			"Lewis Carroll",
+			"książka"
 		]
 	},
 	{
@@ -456,33 +508,36 @@
 		"answer": "naicśezs",
 		"key": "fosfor",
 		"tips": [
-			"Dlaczego miasta na liście się powtarzają? Może trasa też ma znaczenie?"
+			"użyj mapy",
+			"połącz linie"
 		]
 	},
 	{
 		"id": "118",
-		"answer": "8732",
+		"answer": "8723",
 		"key": "avena",
 		"tips": [
-			"Czy ten kosmos nie wydaje Ci się zbyt... zielony? A te czarne dziury na rogach? To nie fizyka kwantowa, to zupełnie inna gra."
+			"bilard",
+			"jakie numery mają te kule?"
 		]
 	},
 	{
 		"id": "119",
-		"answer": ["411 111 29 67 96", "411111296796"],
+		"answer": "411011296796",
 		"key": "lughole",
 		"tips": [
-			"Pisanie tych wszystkich nazw zajmuje tyle czasu... Gdyby tak miały prostsze, krótsze oznaczenia.",
-			"W wyobraźni to tylko chaos. Spróbuj przelać to na papier, a ukryta figura natychmiast stanie się widoczna."
+			"symbole atomowe",
+			"na jakich stronach znajdują się nonagony?"
 		]
 	},
 	{
 		"id": "120",
-		"answer": "9164 783 52583",
+		"answer": ["916478352583", "9164 783 52583"],
 		"key": "",
 		"specialResult": "d29-2-finale",
 		"tips": [
-			"Byli tu już na samym początku."
+			"każda litera ma swoją cyfrę",
+			"komu dziękuje autor dziennika?"
 		]
 	}
 ]

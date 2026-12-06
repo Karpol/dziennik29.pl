@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { formatAnswer } from '../Helpers/answer';
 import { useGameStore } from '../store/GameStore';
+import { resolveTip } from '../Helpers/tips';
 
 const Modal = () => {
 	const [open, setOpen] = useState(false);
@@ -32,16 +33,20 @@ const Modal = () => {
 			const tips = puzzles[currentPage]?.tips ?? [];
 			if (tips.length === 0) {
 				setValue('result', 'Brak dostępnych podpowiedzi');
+				setValue('resultImage', null);
 			} else {
 				const idx = hintIndex % tips.length;
 				const prefix = tips.length > 1 ? `${idx + 1}. ` : '';
-				setValue('result', `${prefix}${tips[idx]}`);
+				const { text, image } = resolveTip(tips[idx]);
+				setValue('result', `${prefix}${text}`);
+				setValue('resultImage', image);
 				setHintIndex(idx + 1);
 			}
 		}
 		if (modalType === 'answer') {
 			const answer = formatAnswer(puzzles[currentPage]?.answer);
 			setValue('result', `Odpowiedź: ${answer}`);
+			setValue('resultImage', null);
 		}
 	};
 

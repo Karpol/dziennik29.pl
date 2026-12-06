@@ -11,6 +11,7 @@ const AnswerForm = () => {
 
 	const checkAnswer = useCallback(() => {
 		const puzzle = puzzles[currentPage];
+		setValue('resultImage', null);
 
 		if (isAnswerCorrect(puzzle?.answer, answer)) {
 			setValue('correctAnswer', true);
@@ -51,6 +52,25 @@ const AnswerForm = () => {
 	return (
 		<div className="container">
 			<h1 className="h1">Rozwiąż zagadkę {puzzles[currentPage]?.id}</h1>
+
+			{(puzzles[currentPage]?.note || puzzles[currentPage]?.links?.length) && (
+				<div className="puzzle-info">
+					{puzzles[currentPage]?.note && (
+						<p className="puzzle-info__note">{puzzles[currentPage]?.note}</p>
+					)}
+					{puzzles[currentPage]?.links?.map((link) => (
+						<a
+							key={link.url}
+							className="puzzle-info__link"
+							href={link.url}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							{link.label} &rsaquo;
+						</a>
+					))}
+				</div>
+			)}
 
 			<div className="form-wrap">
 				<div className="input-shell">

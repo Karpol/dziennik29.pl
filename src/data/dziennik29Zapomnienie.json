@@ -12,16 +12,17 @@
 		"answer": "9831",
 		"key": "cztery",
 		"tips": [
-			"To nie wygląda jak słowa..."
+			"przyjrzyj się literom",
+			"to jest naprawdę proste ;)"
 		]
 	},
 	{
 		"id": "122",
-		"answer": "GEIB",
+		"answer": ["geib", "GEIB"],
 		"key": "dwa",
 		"tips": [
-			"Pełen bałagan: gdzie tu litery, gdzie cyfry, gdzie góra, a gdzie dół? Wszystko stoi na głowie!",
-			"Weź obróć książkę do góry nogami i rozwiązuj."
+			"przyjrzyj się literom",
+			"przenieś cyfry do odpowiednich pól"
 		]
 	},
 	{
@@ -29,15 +30,23 @@
 		"answer": "7536",
 		"key": "brwi",
 		"tips": [
-			"Tutaj musi być jakieś wyjście."
+			"dwa + cztery to…",
+			"żeby wyjść z labiryntu nie musisz przechodzić przez wszystkie cyfry"
 		]
 	},
 	{
 		"id": "124",
 		"answer": "061",
 		"key": "snob",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/cloud/"
+			}
+		],
 		"tips": [
-			"Po prostu uważnie to przelicz."
+			"poszukaj symboli",
+			"policz symbole i użyj równania"
 		]
 	},
 	{
@@ -45,50 +54,56 @@
 		"answer": "kęj",
 		"key": "nato",
 		"tips": [
-			"Czas zagrać w bingo z tymi literami.",
-			"Tego, czego szukasz, nie ma w tych zdaniach."
+			"czegoś tu brakuje…",
+			"alfabet"
 		]
 	},
 	{
 		"id": "126",
-		"answer": ["yzrt", "3"],
+		"answer": "yzrt",
 		"key": "cykl",
 		"tips": [
-			"ASCII"
+			"dwukrotnie = binarnie",
+			"binarnie na dziesiętnie"
 		]
 	},
 	{
 		"id": "127",
 		"answer": "ycbo",
-		"key": "klucz ...",
+		"key": "klucz",
 		"tips": [
-			"Licz tylko to, co wyjątkowe."
+			"123 do 124 oraz 125 do 126",
+			"wina"
 		]
 	},
 	{
 		"id": "128",
 		"answer": "jam",
-		"key": "…143 to ...",
+		"key": "cisza",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/stones/"
+			}
+		],
 		"tips": [
-			"Ten obiekt nie mówi w Twoim języku, ale zostawił Ci instrukcję. Przestań kręcić nim na oślep - klucz do właściwego rytmu jest zapisany tam, gdzie rzadko zaglądasz.",
-			"Nie wszystko, co na marginesie, jest nieważne. Warto czasem opuścić wzrok i znaleźć ten jeden mały wyjątek od reguły."
+			"przyjrzyj się lontowi",
+			"rok = dni = miesięcy; który symbol nie pasuje?"
 		]
 	},
 	{
 		"id": "129",
 		"answer": "161",
 		"key": "względności",
-		"tips": [
-			"Łatwo rozwiążesz tę zagadkę, jeśli chemia w szkole była Twoją mocną stroną.",
-			"Ale we włoskich szkołach ta wskazówka nie byłaby nikomu potrzebna."
-		]
+		"tips": []
 	},
 	{
 		"id": "130",
 		"answer": "enad",
 		"key": "chemii",
 		"tips": [
-			"Te liczby to nie kod do wpisania, lecz instrukcja ruchu. Każda para określa początek i koniec drogi, która układa się w konkretny kształt."
+			"godzina 12 = 0°",
+			"rysuj na zewnątrz"
 		]
 	},
 	{
@@ -96,29 +111,35 @@
 		"answer": "anarbmem",
 		"key": "siedem",
 		"tips": [
-			"Do zwycięstwa zostało tylko kilka kroków.",
-			"Kapitanie, czekamy na współrzędne celu."
+			"gra w statki",
+			"użyj par liter z pierwszej strony i skreśl je z planszy. Zwróć uwagę na to, gdzie znajdują się „puste” współrzędne, ponieważ pomoże ci to zidentyfikować statki, które zostały już wyeliminowane."
 		]
 	},
 	{
 		"id": "132",
-		"answer": "yadhtrib yppah",
+		"answer": ["tal ots", "tal 001", "yadhtrib yppah"],
 		"key": "miasto",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/silence/"
+			}
+		],
 		"tips": [
-			"Ta machina ma przecież instrukcję. Teraz muszę tylko odnaleźć nuty.",
-			"Nie sądzę, żeby to był tekst piosenki do melodii, którą trzeba zagrać. Po co w ogóle jest tu tyle cyfr? Może mam jeszcze wpisać cyfry w odpowiedzi?"
+			"które klawisze?",
+			"poszukaj numerów"
 		]
 	},
 	{
 		"id": "133",
 		"answer": {
-			"value": "6493-6463 :łaizdezrp",
+			"value": "}6493-6463{ :łaizdezrp",
 			"customValidator": "puzzle133"
 		},
 		"key": "obydwa",
 		"tips": [
-			"Może to ma jakiś związek z poprzednią zagadką?",
-			"Może masz wątpliwości i myślisz, że nic o Tobie nie wiemy? Myślisz, że to tylko gra? Wiemy o Tobie wszystko!"
+			"królowa to żona",
+			"odpowiedź nie jest jednoznaczna - dodaj swój rok urodzenia"
 		]
 	},
 	{
@@ -126,7 +147,8 @@
 		"answer": "31",
 		"key": "1000",
 		"tips": [
-			"To wygląda jak tajny raport wywiadu. Tylko dlaczego mam to dziwne, dręczące przeczucie, że ta informacja przez cały czas była gdzieś blisko, w zasięgu ręki?"
+			"gdzieś to widziałem/am…",
+			"okładka?"
 		]
 	},
 	{
@@ -134,7 +156,8 @@
 		"answer": "43573",
 		"key": "korpo",
 		"tips": [
-			"Monotonia usypia czujność. To, co wygląda jak bezużyteczna tapeta, kryje w sobie kilka wyjątków od reguły."
+			"przyjrzyj się uważnie",
+			"mnożenie?"
 		]
 	},
 	{
@@ -142,23 +165,29 @@
 		"answer": "5233",
 		"key": "królik",
 		"tips": [
-			"Szukasz odpowiedzi z daleka? Błąd. Podejdź tak blisko, żeby niemal wsadzić nos w tę tajemnicę."
+			"spójrz przez dziurkę od klucza",
+			"nie kręć nosem :)"
 		]
 	},
 	{
 		"id": "137",
 		"answer": "sapmok",
-		"key": "… nobel",
-		"tips": [
-			"Z rebusu dostaniesz tylko sam fant. Właściwa odpowiedź czeka już w środku."
-		]
+		"key": "nobel",
+		"tips": []
 	},
 	{
 		"id": "138",
 		"answer": "naryt",
 		"key": "glina",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/cave/"
+			}
+		],
 		"tips": [
-			"W tym miejscu moje wskazówki na nic się nie zdadzą. Patrz pod nogi - tam leży Twój nowy punkt odniesienia."
+			"N = 0",
+			"pod jakim kątem się układa?"
 		]
 	},
 	{
@@ -166,7 +195,8 @@
 		"answer": "amzyrahc",
 		"key": "utarg",
 		"tips": [
-			"Przyjrzyj się uważnie, być może zobaczysz coś więcej niż tylko cyfry."
+			"usuń po 2 kamienie",
+			"na co się to składa?"
 		]
 	},
 	{
@@ -174,8 +204,8 @@
 		"answer": "6211",
 		"key": "fort",
 		"tips": [
-			"Powąchaj świnkę! (^(oo)^) Słowo daję, ryba pachnie dokładnie tak samo.",
-			"Potrzebne jest to, co przed momentem zostało powąchane."
+			"gdzieś to widziałem/am…",
+			"(^(oo)^)"
 		]
 	},
 	{
@@ -183,7 +213,8 @@
 		"answer": "613468641",
 		"key": "pierwsze",
 		"tips": [
-			"Plan wymaga precyzji. Nie zgub żadnej cyfry, nawet gdy przecinasz tę ścianę drugi raz."
+			"dwa razy z rzędu ≠ dwa razy",
+			"złóż cyfry do siebie"
 		]
 	},
 	{
@@ -191,8 +222,8 @@
 		"answer": "nis",
 		"key": "afrodyta",
 		"tips": [
-			"Kto to ukrył się w ciemności? Musisz podświetlić korytarz z jednej ze stron.",
-			"W mroku korytarza czai się obcy - to Twój pierwszy przewodnik. On wskaże Ci drogę do kogoś, kto pochodzi z tego miejsca. Jego imię jest tym, czego szukasz."
+			"co widzisz?",
+			"odejmij litery"
 		]
 	},
 	{
@@ -200,7 +231,8 @@
 		"answer": "lec",
 		"key": "nobel",
 		"tips": [
-			"Odeszli już wiele lat temu, ale ich imiona wciąż żyją i pomagają ludzkości. Dziś nazwisko pierwszego z nich doprowadzi Cię do tego drugiego, a spuścizna tego drugiego naprowadzi Cię na odpowiedź."
+			"->",
+			"braille?"
 		]
 	},
 	{
@@ -208,25 +240,32 @@
 		"answer": "koms",
 		"key": "emotikon",
 		"tips": [
-			"Liczba jako zwierzę? Kto to w ogóle wymyślił i w jakiej części świata?",
-			"Ta tradycja przyszła z daleka, ale dziś nikogo już nie dziwi, że te liczby mają swoich zwierzęcych patronów. Pod jakim znakiem upłynął tamten czas?"
+			"chiński zodiak",
+			"którę zwierzę w 1100?"
 		]
 	},
 	{
 		"id": "145",
-		"answer": "450",
+		"answer": ["054", "450"],
 		"key": "2000",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/apparatus/"
+			}
+		],
 		"tips": [
-			"Ona wskaże, czego i gdzie szukać. Podążaj za tym śladem, a doprowadzi Cię prosto do odpowiedzi."
+			"ciekawe na co składają się znaki…",
+			"która osa na okładce?"
 		]
 	},
 	{
 		"id": "146",
 		"answer": "kos",
-		"key": "słońce to kłamstwo",
+		"key": "światło",
 		"tips": [
-			"Okej, to jasne, że te runy stosujemy do słów. To w pewnym sensie funkcje. Ale co, u licha, oznaczają te cyfry? Jaki jest ich cel?",
-			"Runa to odpowiedź na pytanie „co robić”, ale to cyfra decyduje, ile razy masz to powtórzyć."
+			"czym się różni klucz 138 od miny?",
+			"hexagon = usuń literę, koniczyna = zamień kolejność liter"
 		]
 	},
 	{
@@ -234,7 +273,8 @@
 		"answer": "ceżorondej",
 		"key": "strony",
 		"tips": [
-			"Ten chaos punktów ma swój ukryty porządek. Użyj klucza jako filtra - on wyciągnie na wierzch tylko te, które tworzą rozwiązanie."
+			"połącz kropki",
+			"liczby pierwsze są pierwsze"
 		]
 	},
 	{
@@ -242,16 +282,17 @@
 		"answer": "ozależ",
 		"key": "1982",
 		"tips": [
-			"Nieważne, jaki kolor wybrali, nie mają szans się przed Tobą schować. Czas zepsuć im tę zabawę w chowanego."
+			"co widzisz?",
+			"dopasuj nazwy znalezionych zwierząt"
 		]
 	},
 	{
 		"id": "149",
-		"answer": "onreb",
+		"answer": ["onreB", "onreb"],
 		"key": "koala",
 		"tips": [
-			"Te barwy nie należą do żadnego państwa na mapie. Zostaw politykę i spójrz na to z mostka kapitańskiego - statki od wieków rozmawiają tym kodem.",
-			"Chwila, ale jedna flaga jest tutaj obca. Być może to właśnie w niej kryje się odpowiedź?"
+			"jaki alfabet używa flag?",
+			"ostatnia wygląda znajomo…"
 		]
 	},
 	{
@@ -259,16 +300,17 @@
 		"answer": "gunr",
 		"key": "tylko",
 		"tips": [
-			"Wygląda jak zwyczajny rebus, ale bez googlowania się nie obejdzie. Pora odpalić internet.",
-			"{Imię i nazwisko} minus {klucz}"
+			"laureat nagrody to…",
+			"odejmij litery"
 		]
 	},
 	{
 		"id": "151",
 		"answer": "korm",
-		"key": "słońce",
+		"key": "nie-światło",
 		"tips": [
-			"Zęby"
+			"policz zęby",
+			"2, 3 oraz 2, 6"
 		]
 	},
 	{
@@ -276,32 +318,46 @@
 		"answer": "888",
 		"key": "nas",
 		"tips": [
-			"Wystarczy to trochę przekręcić, żeby zobaczyć, gdzie dokładnie kryje się właściwa odpowiedź."
+			"przestaw kostkę",
+			"stopka wydawnicza"
 		]
 	},
 	{
 		"id": "153",
 		"answer": "127945",
 		"key": "wyzwoli",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/lightson/"
+			}
+		],
 		"tips": [
-			"Na dnie sześcianu znajdziesz instrukcję.",
-			"Masz już na koncie działanie zupełnie odwrotne. Wykonanie tego, o co prosi instrukcja, to przecież żaden problem."
+			"ENG: klucze składają się na \"LIGHT\" ORAZ \"SON\" (zapalone światło)",
+			"zgaś światło"
 		]
 	},
 	{
 		"id": "154",
 		"answer": "823",
 		"key": "liczby",
-		"tips": [
-			"Pierwsza część to coś, co odcisnęło trwałe piętno na światowej kulturze."
-		]
+		"tips": []
 	},
 	{
 		"id": "155",
-		"answer": "owtsuzso",
+		"answer": [")NOITPECED :GNE( owtsuzso", "owtsuzso", "noitpeced"],
 		"key": "generują",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/dial/"
+			}
+		],
 		"tips": [
-			"Kiedyś ludzie potrafili pisać całe słowa za pomocą tych klawiszy. Pamiętasz jeszcze czasy przed smartfonami?"
+			{
+				"image": "dziennik29-20.png"
+			},
+			"wystarczy wcisnąć 1 raz"
 		]
 	},
 	{
@@ -309,17 +365,23 @@
 		"answer": "soahc",
 		"key": "grupowo",
 		"tips": [
-			"Ten adres jest całkowicie prawdziwy. Wystarczy go tylko wygooglować.",
-			"Przybliż mapę, być może to ujawni więcej szczegółów.",
-			"O co chodzi z tymi wszystkimi wskazówkami? Szukamy czegoś, bez czego nie da się dostrzec odpowiedzi? Moglibyśmy przecież zastąpić ten przedmiot, gdybyśmy tylko zrozumieli, do czego tak naprawdę służy."
+			"Mastercard",
+			"przyłóż plastik"
 		]
 	},
 	{
 		"id": "157",
-		"answer": ["medeis", "7"],
+		"answer": "medeis",
 		"key": "działania",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/watch/"
+			}
+		],
 		"tips": [
-			"Czego brakuje?"
+			"przyjrzyj się uważnie",
+			"czegoś tu brakuje…"
 		]
 	},
 	{
@@ -327,25 +389,33 @@
 		"answer": "45325",
 		"key": "noc się kończy",
 		"tips": [
-			"Kierunek podpowiedzą Ci klucze.",
-			"Treść słów nie ma tu żadnego znaczenia, potrzebujesz tylko ich drobnych elementów."
+			"zacznij się przemieszczać zaczynając od pajęczyny",
+			"Poruszaj się: LEWO-PRAWO-GÓRA-DÓŁ"
 		]
 	},
 	{
 		"id": "159",
 		"answer": "mad",
 		"key": "ulicznik",
+		"links": [
+			{
+				"label": "Zagadka multimedialna",
+				"url": "https://www.journal29.com/undergo/"
+			}
+		],
 		"tips": [
-			"Przyjrzyj się uważnie - ogniwa tych łańcuchów nie są przecież takie same."
+			"jak to połączyć…",
+			"znaki z książki i obrazka łączą się"
 		]
 	},
 	{
 		"id": "160",
 		"answer": "einatiwś",
-		"key": "",
+		"key": "DOTARŁEŚ NA KONIEC 😊",
 		"specialResult": "d29-3-finale",
 		"tips": [
-			"Trzeba było zdobyć całe mnóstwo kluczy, żeby otworzyć tę stronę. Nie zatrzymuj się teraz, zrób ten ostatni krok. Dosłownie brakuje Ci jeszcze jednego klucza!"
+			"jak to połączyć…",
+			"niektóre litery są zbędne"
 		]
 	}
 ]
